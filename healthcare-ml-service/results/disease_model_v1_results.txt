@@ -1,0 +1,138 @@
+DISEASE MODEL V1
+================
+
+Dataset:
+Synthetic Patient Dataset V2
+
+Records:
+15,000
+
+Training Records:
+12,000
+
+Testing Records:
+3,000
+
+Algorithm:
+Random Forest Classifier
+
+Trees:
+400
+
+Class Weight:
+Balanced
+
+Random State:
+42
+
+
+OVERALL RESULTS
+===============
+
+Top-1 Accuracy:
+73.87%
+
+Top-3 Accuracy:
+95.87%
+
+Macro F1:
+74.20%
+
+Weighted F1:
+73.38%
+
+
+CLASS PERFORMANCE
+=================
+
+ASTHMA_EXACERBATION
+
+Precision: 0.8824
+Recall:    0.9639
+F1:        0.9213
+
+
+CARDIAC_RISK_PRESENTATION
+
+Precision: 0.7767
+Recall:    0.7952
+F1:        0.7859
+
+
+DENGUE_LIKE_ILLNESS
+
+Precision: 0.4449
+Recall:    0.4217
+F1:        0.4330
+
+
+DIABETES_RELATED
+
+Precision: 0.6712
+Recall:    0.8534
+F1:        0.7514
+
+
+GASTROENTERITIS_LIKE_ILLNESS
+
+Precision: 0.8882
+Recall:    0.8970
+F1:        0.8926
+
+
+HYPERTENSION_RELATED
+
+Precision: 0.9636
+Recall:    0.9700
+F1:        0.9668
+
+
+OTHER_LOW_RISK_PRESENTATION
+
+Precision: 0.6168
+Recall:    0.5633
+F1:        0.5889
+
+
+PNEUMONIA_LIKE_ILLNESS
+
+Precision: 0.7757
+Recall:    0.8498
+F1:        0.8111
+
+
+RESPIRATORY_INFECTION
+
+Precision: 0.8039
+Recall:    0.7545
+F1:        0.7784
+
+
+VIRAL_FEVER_LIKE_ILLNESS
+
+Precision: 0.5299
+Recall:    0.4577
+F1:        0.4912
+
+
+OBSERVATIONS
+============
+
+Disease Model V1 achieved 73.87% Top-1 accuracy and
+95.87% Top-3 accuracy on the synthetic V2 test dataset.
+
+Strong performance was observed for synthetic presentation
+classes including hypertension-related, asthma exacerbation,
+gastroenteritis-like illness and pneumonia-like illness.
+
+Greater confusion was observed between dengue-like illness,
+viral-fever-like illness and other overlapping presentations.
+
+The Top-3 result supports the prototype's decision-support
+design, in which several candidate presentation classes can
+be shown to a doctor rather than presenting an automated
+definitive diagnosis.
+
+All reported results represent performance on synthetically
+generated data and do not establish real-world clinical
+diagnostic performance.

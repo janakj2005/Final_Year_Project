@@ -1,0 +1,80 @@
+RISK MODEL V1
+=============
+
+Dataset:
+Synthetic Patient Dataset V1
+
+Records:
+10,000
+
+Train:
+8,000
+
+Test:
+2,000
+
+Algorithm:
+Random Forest Classifier
+
+Trees:
+300
+
+Class Weight:
+Balanced
+
+Random State:
+42
+
+RESULTS
+-------
+
+Accuracy:
+0.7695
+
+Macro F1:
+0.5426
+
+Weighted F1:
+0.7678
+
+
+CLASS PERFORMANCE
+-----------------
+
+LOW
+Precision: 0.8697
+Recall:    0.8401
+F1:        0.8547
+
+MODERATE
+Precision: 0.6497
+Recall:    0.6824
+F1:        0.6656
+
+HIGH
+Precision: 0.6000
+Recall:    0.7091
+F1:        0.6500
+
+CRITICAL
+Precision: 0.0000
+Recall:    0.0000
+F1:        0.0000
+
+
+OBSERVATION
+-----------
+
+The baseline Random Forest performed reasonably on LOW,
+MODERATE and HIGH synthetic risk classes.
+
+However, it failed to correctly identify CRITICAL cases.
+
+All 23 CRITICAL test encounters were classified as HIGH.
+
+The severe class imbalance in Synthetic Dataset V1,
+where CRITICAL represented approximately 1.16% of records,
+is a likely contributor.
+
+This model is retained as a baseline experiment and is not
+suitable for clinical use.

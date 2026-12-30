@@ -1,0 +1,129 @@
+RISK MODEL V2
+=============
+
+Dataset:
+Synthetic Patient Dataset V2
+
+Records:
+15,000
+
+Training Records:
+12,000
+
+Testing Records:
+3,000
+
+Algorithm:
+Random Forest Classifier
+
+Trees:
+300
+
+Class Weight:
+Balanced
+
+Random State:
+42
+
+
+RESULTS
+=======
+
+Accuracy:
+0.7347
+
+Macro F1:
+0.7267
+
+Weighted F1:
+0.7367
+
+
+CLASS PERFORMANCE
+=================
+
+LOW
+Precision: 0.8340
+Recall:    0.7989
+F1:        0.8161
+
+MODERATE
+Precision: 0.6433
+Recall:    0.6334
+F1:        0.6383
+
+HIGH
+Precision: 0.5808
+Recall:    0.6863
+F1:        0.6292
+
+CRITICAL
+Precision: 0.8338
+Recall:    0.8133
+F1:        0.8234
+
+
+CONFUSION MATRIX
+================
+
+           LOW  MODERATE  HIGH  CRITICAL
+
+LOW       1005       251     2         0
+
+MODERATE   200       577   132         2
+
+HIGH         0        69   291        64
+
+CRITICAL     0         0    76       331
+
+
+V1 VS V2
+========
+
+V1 Accuracy:
+76.95%
+
+V2 Accuracy:
+73.47%
+
+V1 Macro F1:
+54.26%
+
+V2 Macro F1:
+72.67%
+
+V1 Critical Recall:
+0%
+
+V2 Critical Recall:
+81.33%
+
+V1 Critical F1:
+0%
+
+V2 Critical F1:
+82.34%
+
+
+OBSERVATION
+===========
+
+Dataset V2 was designed to provide more diverse severe and
+critical synthetic encounters.
+
+Overall accuracy decreased slightly compared with V1.
+
+However, macro F1 increased substantially and detection of
+the CRITICAL synthetic risk class improved from 0% recall
+to 81.33% recall.
+
+Of the 407 CRITICAL test samples, 331 were correctly
+classified as CRITICAL and 76 were classified as HIGH.
+None were classified as MODERATE or LOW.
+
+The results demonstrate improved performance on the
+synthetically generated minority severe-risk class.
+
+These results represent synthetic-data performance only
+and do not establish clinical validity or real-world
+diagnostic performance.
